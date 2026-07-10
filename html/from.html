@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/form.css">
+    <script defer src="/js/form.js"></script>
+</head>
+<body>
+    <div>
+        <form id="form" action="">
+            <div class="min">
+            <label class="frs" for="">full name</label>
+            <input type="text" id="fullname" required>
+            <small id="nameError"></small>
+
+            </div>
+
+            <label class="frs" for="">Email</label>
+            <input class="ee" type="email" name="" id="email">
+            <small id="emailError"></small><br>
+
+            <label class="frs" for="">phone Number</label>
+            <input class="ee" type="number" id="phone">
+            <small id="phoneError"></small><br>
+
+            <label class="frs" for="">Username</label>
+            <input class="ee" type="text" id="userName">
+            <small id="userError"></small><br>
+
+            <label class="frs" for="">Password</label>
+            <input class="ee" type="password" id="password">
+            <small id="passwordError"></small><br>
+
+            <label class="frs" for="">Confirm Password</label>
+            <input class="ee" type="password" id="confrimPassword">
+            <small id="confirmError"></small><br>
+
+            <label class="frs" for="">Age</label>
+            <input class="ee" type="number" name="gender" id="age">
+            <small id="ageError"></small>
+            <div class="mm">
+                <div class="lb">
+                    <label for="">male</label>
+                    <input type="radio" name="gender">
+                </div>
+                <div>
+                    <label for="">female</label>
+                    <input type="radio" name="gender" value="female">
+                </div><br>
+            </div>
+            <small id="genderError"></small>
+
+            <p>i agree to the terms and conditions <input type="checkbox"></p>
+
+            <button id="">register</button>
+
+
+
+        </form>
+    </div>
+</body>
+</html>
